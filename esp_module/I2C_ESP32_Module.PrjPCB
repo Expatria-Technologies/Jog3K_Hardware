@@ -115,7 +115,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=VTPOGMYO
 
 [Document5]
 DocumentPath=..\..\altium_jlc_libraries\CrystalOscillator.SchLib
@@ -132,7 +132,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=FITEGSRK
 
 [Document6]
 DocumentPath=..\..\altium_jlc_libraries\Diode.SchLib
@@ -149,7 +149,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=JHFWXUNK
 
 [Document7]
 DocumentPath=..\..\altium_jlc_libraries\FBEAD.SchLib
@@ -166,7 +166,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=GBUUCOMP
 
 [Document8]
 DocumentPath=..\..\altium_jlc_libraries\Header.PcbLib
@@ -200,7 +200,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=PAAPSNUC
 
 [Document10]
 DocumentPath=..\..\altium_jlc_libraries\IC.SchLib
@@ -217,7 +217,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=VITYGUXC
 
 [Document11]
 DocumentPath=..\..\altium_jlc_libraries\IC_temp.SchLib
@@ -234,7 +234,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=GQNPVBEG
 
 [Document12]
 DocumentPath=..\..\altium_jlc_libraries\IUD.SchLib
@@ -251,7 +251,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=VMPXMJDM
 
 [Document13]
 DocumentPath=..\..\altium_jlc_libraries\LDO.SchLib
@@ -268,7 +268,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=CCDDGAMC
 
 [Document14]
 DocumentPath=..\..\altium_jlc_libraries\LED.SchLib
@@ -285,7 +285,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=SQBERQTN
 
 [Document15]
 DocumentPath=..\..\altium_jlc_libraries\MCU.SchLib
@@ -302,7 +302,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=JSSXFVPY
 
 [Document16]
 DocumentPath=..\..\altium_jlc_libraries\Miscellaneous Devices LC.PcbLib
@@ -336,7 +336,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=RNJWUMFL
 
 [Document18]
 DocumentPath=..\..\altium_jlc_libraries\NetTie.PcbLib
@@ -370,7 +370,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=ACUBZLPY
 
 [Document20]
 DocumentPath=..\..\altium_jlc_libraries\RES.SchLib
@@ -387,7 +387,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=HLBESONQ
 
 [Document21]
 DocumentPath=..\..\altium_jlc_libraries\Transistor_NPN.SchLib
@@ -404,7 +404,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=SNXALUAE
 
 [Document22]
 DocumentPath=..\..\altium_jlc_libraries\Transistor_PNP.SchLib
@@ -421,7 +421,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=WRTBQHMJ
 
 [Document23]
 DocumentPath=..\..\altium_jlc_libraries\Universal_breakout.PcbLib
@@ -472,7 +472,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=JPNFQUAG
 
 [Document26]
 DocumentPath=..\..\altium_jlc_libraries\Zener.SchLib
@@ -489,7 +489,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=FGGVQLSB
 
 [Document27]
 DocumentPath=..\..\altium_jlc_libraries\Miscellaneous Connectors\Miscellaneous Connectors.PcbLib
@@ -542,6 +542,10 @@ Variation8=Designator=J4|UniqueId=\AFAOVGNO\OMXGGYDJ\SHJRYKKM|Kind=0|AlternatePa
 Variation9=Designator=P14|UniqueId=\AFAOVGNO\OMXGGYDJ\EBQMVKNT|Kind=0|AlternatePart= 
 ParamVariationCount=0
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for I2C_Jog_Controller\BOM\JLPCB BOM-I2C_ESP32_Module_A1_FULL_ASSEMBLY.xlsx
+DItemRevisionGUID=
+
 [SearchPath1]
 Path=C:\Users\Public\Documents\Altium\AD17\Library\*.*
 IncludeSubFolders=1
@@ -555,20 +559,20 @@ Path=..\libraries\*.*
 IncludeSubFolders=1
 
 [Parameter1]
-Name=PCBPARTNO
-Value=Jog3K
+Name=VarRevNo
+Value=A1
 
 [Parameter2]
+Name=Title
+Value=JOG_ESP_MODULE
+
+[Parameter3]
 Name=PCBREVNO
 Value=A1
 
-[Parameter3]
-Name=Title
-Value=Jog3K
-
 [Parameter4]
-Name=VarRevNo
-Value=A1
+Name=PCBPARTNO
+Value=JOG_ESP_MODULE
 
 [Configuration1]
 Name=Default Configuration
