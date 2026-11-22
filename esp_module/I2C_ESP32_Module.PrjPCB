@@ -560,7 +560,7 @@ IncludeSubFolders=1
 
 [Parameter1]
 Name=VarRevNo
-Value=A1
+Value=A2
 
 [Parameter2]
 Name=Title
@@ -568,7 +568,7 @@ Value=JOG_ESP_MODULE
 
 [Parameter3]
 Name=PCBREVNO
-Value=A1
+Value=A2
 
 [Parameter4]
 Name=PCBPARTNO
