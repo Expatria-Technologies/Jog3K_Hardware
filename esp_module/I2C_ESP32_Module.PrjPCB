@@ -200,7 +200,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=PAAPSNUC
+DocumentUniqueId=ZSAVASEI
 
 [Document10]
 DocumentPath=..\..\altium_jlc_libraries\IC.SchLib
@@ -559,20 +559,20 @@ Path=..\libraries\*.*
 IncludeSubFolders=1
 
 [Parameter1]
-Name=VarRevNo
-Value=A2
-
-[Parameter2]
-Name=Title
+Name=PCBPARTNO
 Value=JOG_ESP_MODULE
 
-[Parameter3]
+[Parameter2]
 Name=PCBREVNO
 Value=A2
 
-[Parameter4]
-Name=PCBPARTNO
+[Parameter3]
+Name=Title
 Value=JOG_ESP_MODULE
+
+[Parameter4]
+Name=VarRevNo
+Value=A2
 
 [Configuration1]
 Name=Default Configuration
